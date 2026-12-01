@@ -42,7 +42,7 @@ def _parse_dirs_from_env(env_value: Optional[str], default: str) -> List[Path]:
 
 GLOBAL_SKILLS_DIRS = _parse_dirs_from_env(
     os.environ.get("SKILLS_GLOBAL_DIRS"),
-    r"D:\projekty\gemini-agent-skills",
+    r"D:\gemini-agent-skills",
 )
 
 DEFAULT_TARGET_DIR = ".agents/skills"   # default target directory in project
